@@ -804,13 +804,7 @@
       ]
     },
     "582954eb-75bb-4b80-8f2f-767817c57261": {
-      "components": {
-        "f7cd1d4d-091d-4acc-a003-8f9e25d5afb6": {
-          "id": "f7cd1d4d-091d-4acc-a003-8f9e25d5afb6",
-          "name": "nota-permanente",
-          "parameters": {}
-        }
-      },
+      "components": {},
       "geometry": null,
       "id": "582954eb-75bb-4b80-8f2f-767817c57261",
       "imageTarget": {
@@ -1424,37 +1418,6 @@
     },
     "a5bb0a1a-7f22-4124-a959-6f964d9412c5": {
       "components": {
-        "07b70092-3b4c-45b5-ba11-9f841877e2a4": {
-          "id": "07b70092-3b4c-45b5-ba11-9f841877e2a4",
-          "name": "tap-info",
-          "parameters": {
-            "text": "Marcador Recurso 3 detectado"
-          }
-        },
-        "4941d075-0f14-4489-847f-6aef277083fe": {
-          "id": "4941d075-0f14-4489-847f-6aef277083fe",
-          "name": "tap-info",
-          "parameters": {
-            "alto": 0,
-            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
-          }
-        },
-        "60da0b1d-c20a-4449-98eb-08c555e2866d": {
-          "id": "60da0b1d-c20a-4449-98eb-08c555e2866d",
-          "name": "tap-info",
-          "parameters": {
-            "offsetY": 0.15,
-            "text": "Recurso 3"
-          }
-        },
-        "7e956b46-0ad7-4160-ae54-19c2ba1cccda": {
-          "id": "7e956b46-0ad7-4160-ae54-19c2ba1cccda",
-          "name": "tap-info",
-          "parameters": {
-            "target": "Recurso_3",
-            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
-          }
-        },
         "996bca1d-704e-4bb9-9f86-10f6dd2a8de2": {
           "id": "996bca1d-704e-4bb9-9f86-10f6dd2a8de2",
           "name": "inre-animacion",
@@ -1468,14 +1431,6 @@
             "pivoteZ": 0,
             "tramos": "[]",
             "velocidad": 1
-          }
-        },
-        "9dfa60fe-d305-443e-a568-379f74a545ba": {
-          "id": "9dfa60fe-d305-443e-a568-379f74a545ba",
-          "name": "tap-info",
-          "parameters": {
-            "target": "Recurso_3",
-            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
           }
         }
       },
@@ -1999,22 +1954,6 @@
     },
     "d707f50d-167b-4ab1-96a6-74dcfd1afcb7": {
       "components": {
-        "34e7cccf-893f-493b-ad58-6141b8a8d87c": {
-          "id": "34e7cccf-893f-493b-ad58-6141b8a8d87c",
-          "name": "tap-info",
-          "parameters": {
-            "target": "Recurso_4",
-            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
-          }
-        },
-        "3c31a818-095e-48f7-bfdf-8cd0865d7304": {
-          "id": "3c31a818-095e-48f7-bfdf-8cd0865d7304",
-          "name": "tap-info",
-          "parameters": {
-            "alto": 0,
-            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
-          }
-        },
         "__inre_aparicion__": {
           "id": "__inre_aparicion__",
           "name": "inre-aparicion",
@@ -2024,14 +1963,6 @@
             "esGltf": true,
             "esTextura": false,
             "esVideo": false
-          }
-        },
-        "af400fb3-8cf5-4f79-bdaa-a9fdbb8f8d49": {
-          "id": "af400fb3-8cf5-4f79-bdaa-a9fdbb8f8d49",
-          "name": "tap-info",
-          "parameters": {
-            "offsetY": 0.15,
-            "text": "Recurso 4"
           }
         },
         "f4d645f4-76aa-425f-92f0-4e8f92bc029a": {
@@ -2047,14 +1978,6 @@
             "pivoteZ": 0,
             "tramos": "[]",
             "velocidad": 1
-          }
-        },
-        "fa50745a-62f8-4392-91a3-92a52328ca13": {
-          "id": "fa50745a-62f8-4392-91a3-92a52328ca13",
-          "name": "tap-info",
-          "parameters": {
-            "target": "Recurso_4",
-            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
           }
         }
       },
