@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/Recurso_9_luminance.png",
+  "resources": {
+    "originalImage": "Recurso_9_original.png",
+    "croppedImage": "Recurso_9_cropped.png",
+    "thumbnailImage": "Recurso_9_thumbnail.png",
+    "luminanceImage": "Recurso_9_luminance.png"
+  },
+  "name": "Recurso_9",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 9,
+    "width": 135,
+    "height": 180,
+    "isRotated": false,
+    "originalWidth": 153,
+    "originalHeight": 180
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1796289254949,
+  "updated": 1796289254949
+}

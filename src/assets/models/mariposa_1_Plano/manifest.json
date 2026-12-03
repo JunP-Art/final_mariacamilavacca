@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "modelId": "mariposa_1_Plano",
+  "name": "Plano",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -0.5120092630386353,
+      -10.603510856628418,
+      -5.350611686706543
+    ],
+    "max": [
+      0.5120092630386353,
+      10.603510856628418,
+      5.350611686706543
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 11.88804615544517
+  },
+  "analysis": {
+    "vertices": 78,
+    "triangles": 32,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 936,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      1.0240185260772705,
+      21.207021713256836,
+      10.701223373413086
+    ],
+    "boundingBox": {
+      "min": [
+        -0.5120092630386353,
+        -10.603510856628418,
+        -5.350611686706543
+      ],
+      "max": [
+        0.5120092630386353,
+        10.603510856628418,
+        5.350611686706543
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 3816,
+    "estimatedGpuBytes": 2880,
+    "issues": [
+      {
+        "code": "out-of-scale",
+        "severity": "warn",
+        "message": "Dimensiones muy grandes (21.2 m). En AR la unidad es el metro."
+      }
+    ],
+    "needsOptimization": false,
+    "recommendedProfile": "none"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 32,
+      "vertices": 78,
+      "bytes": 3372,
+      "geometricError": 0,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 0,
+  "streaming": {
+    "progressive": false,
+    "memoryBudgetMb": 256,
+    "meshCompression": "none",
+    "textureCompression": "none"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}

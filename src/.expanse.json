@@ -1,0 +1,2427 @@
+{
+  "entrySpaceId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+  "inreTimeline": {
+    "duration": 5,
+    "fps": 30,
+    "loop": true,
+    "autoplay": true,
+    "items": [
+      {
+        "object": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+        "tracks": [
+          {
+            "property": "position.x",
+            "keys": [
+              {
+                "time": 0,
+                "value": -0.005
+              }
+            ]
+          },
+          {
+            "property": "position.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": -0.546
+              }
+            ]
+          },
+          {
+            "property": "position.z",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0.28
+              }
+            ]
+          },
+          {
+            "property": "rotation.x",
+            "keys": [
+              {
+                "time": 0,
+                "value": -0.7725890980156344
+              }
+            ]
+          },
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": -91.05
+              },
+              {
+                "time": 0.09309999999403076,
+                "value": -91.04637431114553
+              },
+              {
+                "time": 2.5,
+                "value": 88.95
+              },
+              {
+                "time": 5,
+                "value": 268.95
+              }
+            ]
+          },
+          {
+            "property": "rotation.z",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0
+              },
+              {
+                "time": 0.09309999999403076,
+                "value": -8.925363425533138
+              }
+            ]
+          },
+          {
+            "property": "scale.x",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0.052
+              }
+            ]
+          },
+          {
+            "property": "scale.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0.052
+              }
+            ]
+          },
+          {
+            "property": "scale.z",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0.052
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "d707f50d-167b-4ab1-96a6-74dcfd1afcb7",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": -180
+              },
+              {
+                "time": 2.5,
+                "value": 0
+              },
+              {
+                "time": 5,
+                "value": 180
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "938b07b7-18e7-479a-9d79-8cba5050691f",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 0
+              },
+              {
+                "time": 2.5,
+                "value": 180
+              },
+              {
+                "time": 5,
+                "value": 360
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 90
+              },
+              {
+                "time": 2.5,
+                "value": 270
+              },
+              {
+                "time": 5,
+                "value": 450
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "0d83b20b-d346-4924-85f8-d39426dedeff",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 22.64
+              },
+              {
+                "time": 2.5,
+                "value": 202.64
+              },
+              {
+                "time": 5,
+                "value": 382.64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "a25ce23e-efd3-4f8b-84e9-e0cc1072a8ac",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 90
+              },
+              {
+                "time": 2.5,
+                "value": 270
+              },
+              {
+                "time": 5,
+                "value": 450
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "c73df6a4-a53c-44e5-870f-43a01c74d356",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 90
+              },
+              {
+                "time": 2.5,
+                "value": 270
+              },
+              {
+                "time": 5,
+                "value": 450
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "e3a7f7bd-a00e-423f-96d9-0a73bd3fdd5e",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": 90
+              },
+              {
+                "time": 2.5,
+                "value": 270
+              },
+              {
+                "time": 5,
+                "value": 450
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "object": "03967f8d-3ebf-4c45-b5fa-56a99a50b94e",
+        "tracks": [
+          {
+            "property": "rotation.y",
+            "keys": [
+              {
+                "time": 0,
+                "value": -66.65
+              },
+              {
+                "time": 2.5,
+                "value": 113.35
+              },
+              {
+                "time": 5,
+                "value": 293.35
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "objects": {
+    "026575cb-0f58-4312-897b-c7ac8276c0c8": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mariposa_1_Cubo006/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mariposa_1_Cubo006/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "026575cb-0f58-4312-897b-c7ac8276c0c8",
+      "material": null,
+      "name": "Cubo006",
+      "order": 2.0274656674281393,
+      "parentId": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "position": [
+        -0.026963386684656143,
+        19.093473434448242,
+        -1.138580083847046
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "03967f8d-3ebf-4c45-b5fa-56a99a50b94e": {
+      "components": {
+        "58eaa996-1214-493c-b64c-2468137ac325": {
+          "id": "58eaa996-1214-493c-b64c-2468137ac325",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":-66.65},{\"time\":2.5,\"value\":113.35},{\"time\":5,\"value\":293.35}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        }
+      },
+      "geometry": null,
+      "id": "03967f8d-3ebf-4c45-b5fa-56a99a50b94e",
+      "material": null,
+      "name": "copa_1",
+      "order": 0.3819054776697961,
+      "parentId": "582954eb-75bb-4b80-8f2f-767817c57261",
+      "position": [
+        -0.007,
+        -0.431,
+        0.27
+      ],
+      "rotation": [
+        0.16016643383876888,
+        0.5985739706121282,
+        -0.12369158768517381,
+        0.775084709120831
+      ],
+      "scale": [
+        0.036,
+        0.036,
+        0.036
+      ]
+    },
+    "09ef873e-df22-45f8-98a0-6e44d5fd8dc9": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/Book_Book2_Closed_2/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/Book_Book2_Closed_2/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "09ef873e-df22-45f8-98a0-6e44d5fd8dc9",
+      "material": null,
+      "name": "Book2_Closed_2",
+      "order": 1.8012847447933984,
+      "parentId": "c73df6a4-a53c-44e5-870f-43a01c74d356",
+      "position": [
+        0.0001506507396697998,
+        -0.009043097496032715,
+        0.015191793441772461
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "0d83b20b-d346-4924-85f8-d39426dedeff": {
+      "components": {
+        "9d34e606-5ba6-44d6-9956-69a1d40abbde": {
+          "id": "9d34e606-5ba6-44d6-9956-69a1d40abbde",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":22.64},{\"time\":2.5,\"value\":202.64},{\"time\":5,\"value\":382.64}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        },
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Rocketship.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "0d83b20b-d346-4924-85f8-d39426dedeff",
+      "material": null,
+      "name": "Rocketship",
+      "order": 0.2890304227839179,
+      "parentId": "6f3f7186-af63-4d61-9119-013fe555d97c",
+      "position": [
+        0,
+        -0.09900000000000003,
+        0.18200000000000002
+      ],
+      "rotation": [
+        0.01443986848758727,
+        0.0028901690702071714,
+        0.19623819611167573,
+        0.9804456677999258
+      ],
+      "scale": [
+        0.297,
+        0.297,
+        0.297
+      ]
+    },
+    "0ed09589-1841-407c-90d2-e3ac7dcda0b1": {
+      "components": {},
+      "geometry": null,
+      "id": "0ed09589-1841-407c-90d2-e3ac7dcda0b1",
+      "imageTarget": {
+        "name": "Recurso_4"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_4",
+      "order": 4.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "11a65a60-a11c-4713-868a-b0c0ad6d4f9e": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mariposa_1_Cubo005/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mariposa_1_Cubo005/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "11a65a60-a11c-4713-868a-b0c0ad6d4f9e",
+      "material": null,
+      "name": "Cubo005",
+      "order": 1.0274656674281393,
+      "parentId": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "position": [
+        -0.026963235810399055,
+        19.093473434448242,
+        1.1249760687351227
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "20988944-1a87-46a7-9904-ee52808a7f2a": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Cubo002/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Cubo002/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "20988944-1a87-46a7-9904-ee52808a7f2a",
+      "material": null,
+      "name": "Cubo002",
+      "order": 2.390012507707365,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        0.03903007507324219,
+        9.260262727737427,
+        4.76837158203125e-7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "250cb300-38fb-4dea-8baa-bd7a87c262bc": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/piezas_1_Plano005/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/piezas_1_Plano005/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "250cb300-38fb-4dea-8baa-bd7a87c262bc",
+      "material": null,
+      "name": "Plano005",
+      "order": 2.3022629076996797,
+      "parentId": "938b07b7-18e7-479a-9d79-8cba5050691f",
+      "position": [
+        16.48011827468872,
+        0.8147878050804138,
+        -3.011044979095459
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "3ab75139-694a-4330-9500-88951f9a92a0": {
+      "components": {},
+      "geometry": null,
+      "id": "3ab75139-694a-4330-9500-88951f9a92a0",
+      "imageTarget": {
+        "name": "Recurso_6"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_6",
+      "order": 6.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "3de3a0d3-2aa4-455e-9a28-9650738c1420": {
+      "components": {},
+      "geometry": null,
+      "id": "3de3a0d3-2aa4-455e-9a28-9650738c1420",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "574bc687-71d1-4b8a-b2a3-434f5b909182": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/piezas_1_Plano004/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/piezas_1_Plano004/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "574bc687-71d1-4b8a-b2a3-434f5b909182",
+      "material": null,
+      "name": "Plano004",
+      "order": 1.30226290769968,
+      "parentId": "938b07b7-18e7-479a-9d79-8cba5050691f",
+      "position": [
+        0,
+        0.8147878050804138,
+        -6.241806268692017
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "582954eb-75bb-4b80-8f2f-767817c57261": {
+      "components": {
+        "f7cd1d4d-091d-4acc-a003-8f9e25d5afb6": {
+          "id": "f7cd1d4d-091d-4acc-a003-8f9e25d5afb6",
+          "name": "nota-permanente",
+          "parameters": {}
+        }
+      },
+      "geometry": null,
+      "id": "582954eb-75bb-4b80-8f2f-767817c57261",
+      "imageTarget": {
+        "name": "Recurso_11"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_11",
+      "order": 11.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "61452c88-adac-4e5d-bf6a-a05a5aee02da": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/Book_Book2_Closed_1/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/Book_Book2_Closed_1/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "61452c88-adac-4e5d-bf6a-a05a5aee02da",
+      "material": null,
+      "name": "Book2_Closed_1",
+      "order": 0.8012847447933984,
+      "parentId": "c73df6a4-a53c-44e5-870f-43a01c74d356",
+      "position": [
+        0,
+        0,
+        -0.007883414626121521
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "6b19f300-1906-440f-8136-7ba62f0dbfc0": {
+      "components": {},
+      "geometry": null,
+      "id": "6b19f300-1906-440f-8136-7ba62f0dbfc0",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "6f3f7186-af63-4d61-9119-013fe555d97c": {
+      "components": {},
+      "geometry": null,
+      "id": "6f3f7186-af63-4d61-9119-013fe555d97c",
+      "imageTarget": {
+        "name": "Recurso_7"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_7",
+      "order": 7.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "73124170-37bd-4363-941a-4ba157d5f818": {
+      "components": {},
+      "geometry": null,
+      "id": "73124170-37bd-4363-941a-4ba157d5f818",
+      "imageTarget": {
+        "name": "Recurso_8"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_8",
+      "order": 8.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7ee5eb4d-92ae-4dcb-a791-5bc507e0534f": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/boton_2_Plano002/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/boton_2_Plano002/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "7ee5eb4d-92ae-4dcb-a791-5bc507e0534f",
+      "material": null,
+      "name": "Plano002",
+      "order": 1.0228963693122763,
+      "parentId": "e3a7f7bd-a00e-423f-96d9-0a73bd3fdd5e",
+      "position": [
+        -0.6669407337903976,
+        8.4889395236969,
+        0.13087522983551025
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7fcab1b5-93ea-4203-b498-359f84d1215f": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.4,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Esfera001/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Esfera001/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "7fcab1b5-93ea-4203-b498-359f84d1215f",
+      "material": null,
+      "name": "Esfera001",
+      "order": 5.390012507707365,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        2.5430045127868652,
+        8.375111818313599,
+        -2.682209014892578e-7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "8421f451-3860-4f33-bc36-0b7c1182e734": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.24,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Cubo003/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Cubo003/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "8421f451-3860-4f33-bc36-0b7c1182e734",
+      "material": null,
+      "name": "Cubo003",
+      "order": 3.390012507707365,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        -0.08160191774368286,
+        8.346940040588379,
+        -9.5367431640625e-7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "938b07b7-18e7-479a-9d79-8cba5050691f": {
+      "components": {
+        "616733a3-19ab-4f4b-aaf1-b4daa46c35a9": {
+          "id": "616733a3-19ab-4f4b-aaf1-b4daa46c35a9",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":0},{\"time\":2.5,\"value\":180},{\"time\":5,\"value\":360}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        }
+      },
+      "geometry": null,
+      "id": "938b07b7-18e7-479a-9d79-8cba5050691f",
+      "material": null,
+      "name": "piezas_1",
+      "order": 0.7355248264738838,
+      "parentId": "9ecefb0e-8ecf-4152-b395-83fe0b89df22",
+      "position": [
+        -0.092,
+        -0.329,
+        0.48
+      ],
+      "rotation": [
+        -0.7069836650330525,
+        0.01319459648615481,
+        -0.013194596486154809,
+        -0.7069836650330527
+      ],
+      "scale": [
+        0.018,
+        0.018,
+        0.018
+      ]
+    },
+    "9a8298b4-854e-4259-ad99-54e3fe84bc79": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.32,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Esfera/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Esfera/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "9a8298b4-854e-4259-ad99-54e3fe84bc79",
+      "material": null,
+      "name": "Esfera",
+      "order": 4.390012507707365,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        2.045677423477173,
+        8.37511134147644,
+        -5.364418029785156e-7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "9ecefb0e-8ecf-4152-b395-83fe0b89df22": {
+      "components": {},
+      "geometry": null,
+      "id": "9ecefb0e-8ecf-4152-b395-83fe0b89df22",
+      "imageTarget": {
+        "name": "Recurso_5"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_5",
+      "order": 5.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "a123968a-29ed-436b-955e-5e75a6a859fc": {
+      "components": {},
+      "geometry": null,
+      "id": "a123968a-29ed-436b-955e-5e75a6a859fc",
+      "imageTarget": {
+        "name": "Recurso_10"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_10",
+      "order": 10.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "a25ce23e-efd3-4f8b-84e9-e0cc1072a8ac": {
+      "components": {
+        "729c1706-00fd-4cea-8180-3a89ee867e74": {
+          "id": "729c1706-00fd-4cea-8180-3a89ee867e74",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":90},{\"time\":2.5,\"value\":270},{\"time\":5,\"value\":450}]}]",
+            "pivoteX": 1530.396,
+            "pivoteY": 126.767,
+            "pivoteZ": 2111.784,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        },
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "ef2b122c-20f8-4c40-a1b2-68fcf106f62a": {
+          "id": "ef2b122c-20f8-4c40-a1b2-68fcf106f62a",
+          "name": "orbit-controls",
+          "parameters": {
+            "distanceMax": 10,
+            "distanceMin": 0.5,
+            "speed": 1
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Laptop.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "a25ce23e-efd3-4f8b-84e9-e0cc1072a8ac",
+      "inrePivot": [
+        1530.396,
+        126.767,
+        2111.784
+      ],
+      "material": null,
+      "name": "Laptop",
+      "order": 0.8804136678786973,
+      "parentId": "73124170-37bd-4363-941a-4ba157d5f818",
+      "position": [
+        2.149,
+        -0.829,
+        1.754
+      ],
+      "rotation": [
+        -0.688628009368675,
+        0.16059721265618546,
+        -0.6886280093686751,
+        0.16059721265618548
+      ],
+      "scale": [
+        -0.001,
+        -0.001,
+        -0.001
+      ]
+    },
+    "a44bb724-ad5f-4ab6-8aad-5ae92a05a863": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.32,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mariposa_1_Plano001/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mariposa_1_Plano001/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "a44bb724-ad5f-4ab6-8aad-5ae92a05a863",
+      "material": null,
+      "name": "Plano001",
+      "order": 4.027465667428139,
+      "parentId": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "position": [
+        0.1826663613319397,
+        13.983282446861267,
+        -5.405603060498834
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "a5bb0a1a-7f22-4124-a959-6f964d9412c5": {
+      "components": {
+        "07b70092-3b4c-45b5-ba11-9f841877e2a4": {
+          "id": "07b70092-3b4c-45b5-ba11-9f841877e2a4",
+          "name": "tap-info",
+          "parameters": {
+            "text": "Marcador Recurso 3 detectado"
+          }
+        },
+        "4941d075-0f14-4489-847f-6aef277083fe": {
+          "id": "4941d075-0f14-4489-847f-6aef277083fe",
+          "name": "tap-info",
+          "parameters": {
+            "alto": 0,
+            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
+          }
+        },
+        "60da0b1d-c20a-4449-98eb-08c555e2866d": {
+          "id": "60da0b1d-c20a-4449-98eb-08c555e2866d",
+          "name": "tap-info",
+          "parameters": {
+            "offsetY": 0.15,
+            "text": "Recurso 3"
+          }
+        },
+        "7e956b46-0ad7-4160-ae54-19c2ba1cccda": {
+          "id": "7e956b46-0ad7-4160-ae54-19c2ba1cccda",
+          "name": "tap-info",
+          "parameters": {
+            "target": "Recurso_3",
+            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
+          }
+        },
+        "996bca1d-704e-4bb9-9f86-10f6dd2a8de2": {
+          "id": "996bca1d-704e-4bb9-9f86-10f6dd2a8de2",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"position.x\",\"keys\":[{\"time\":0,\"value\":-0.005}]},{\"property\":\"position.y\",\"keys\":[{\"time\":0,\"value\":-0.546}]},{\"property\":\"position.z\",\"keys\":[{\"time\":0,\"value\":0.28}]},{\"property\":\"rotation.x\",\"keys\":[{\"time\":0,\"value\":-0.7725890980156344}]},{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":-91.05},{\"time\":0.09309999999403076,\"value\":-91.04637431114553},{\"time\":2.5,\"value\":88.95},{\"time\":5,\"value\":268.95}]},{\"property\":\"rotation.z\",\"keys\":[{\"time\":0,\"value\":0},{\"time\":0.09309999999403076,\"value\":-8.925363425533138}]},{\"property\":\"scale.x\",\"keys\":[{\"time\":0,\"value\":0.052}]},{\"property\":\"scale.y\",\"keys\":[{\"time\":0,\"value\":0.052}]},{\"property\":\"scale.z\",\"keys\":[{\"time\":0,\"value\":0.052}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        },
+        "9dfa60fe-d305-443e-a568-379f74a545ba": {
+          "id": "9dfa60fe-d305-443e-a568-379f74a545ba",
+          "name": "tap-info",
+          "parameters": {
+            "target": "Recurso_3",
+            "text": "Aprenderás los fundamentos del diseño, la comunicación visual, el dibujo y la fotografía. Comenzarás a explorar cómo transformar tus ideas en imágenes y mensajes."
+          }
+        }
+      },
+      "geometry": null,
+      "id": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "material": null,
+      "name": "triangulo_2",
+      "order": 0.37411748121504573,
+      "parentId": "c376f9af-ded3-42c1-b7ca-f4ad576bc636",
+      "position": [
+        -0.005,
+        -0.546,
+        0.397
+      ],
+      "rotation": [
+        0.05080934542466803,
+        -0.7117221446710889,
+        -0.05930998347900547,
+        0.6981062419589318
+      ],
+      "scale": [
+        0.052,
+        0.052,
+        0.052
+      ]
+    },
+    "b67d0b3e-d413-49a2-a902-f101f61c7975": {
+      "components": {
+        "2e0b2aa1-b858-467e-8c11-8e4c4ab0745a": {
+          "id": "2e0b2aa1-b858-467e-8c11-8e4c4ab0745a",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":90},{\"time\":2.5,\"value\":270},{\"time\":5,\"value\":450}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        }
+      },
+      "geometry": null,
+      "id": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "material": null,
+      "name": "mariposa_1",
+      "order": 0.08096120518186745,
+      "parentId": "3ab75139-694a-4330-9500-88951f9a92a0",
+      "position": [
+        0,
+        -0.409,
+        0.147
+      ],
+      "rotation": [
+        1.9626155733547187e-17,
+        0.7071067811865476,
+        -1.962615573354719e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.03,
+        0.03,
+        0.03
+      ]
+    },
+    "c376f9af-ded3-42c1-b7ca-f4ad576bc636": {
+      "components": {},
+      "geometry": null,
+      "id": "c376f9af-ded3-42c1-b7ca-f4ad576bc636",
+      "imageTarget": {
+        "name": "Recurso_3"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_3",
+      "order": 3.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "c73df6a4-a53c-44e5-870f-43a01c74d356": {
+      "components": {
+        "1992a497-54e8-42a4-a071-cc82157c2bd4": {
+          "id": "1992a497-54e8-42a4-a071-cc82157c2bd4",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":90},{\"time\":2.5,\"value\":270},{\"time\":5,\"value\":450}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        }
+      },
+      "geometry": null,
+      "id": "c73df6a4-a53c-44e5-870f-43a01c74d356",
+      "material": null,
+      "name": "Book",
+      "order": 0.07049127521417042,
+      "parentId": "fd872535-c424-454e-a64c-5eedb9cb62d6",
+      "position": [
+        0,
+        0,
+        0.164
+      ],
+      "rotation": [
+        2.4532694666933987e-18,
+        0.7071067811865475,
+        -2.4532694666933983e-18,
+        0.7071067811865476
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "c75fe724-e26f-4d1e-b7a9-3f60fff71365": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/boton_2_Cubo007/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/boton_2_Cubo007/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "c75fe724-e26f-4d1e-b7a9-3f60fff71365",
+      "material": null,
+      "name": "Cubo007",
+      "order": 0.022896369312276343,
+      "parentId": "e3a7f7bd-a00e-423f-96d9-0a73bd3fdd5e",
+      "position": [
+        0.9091811180114746,
+        8.464099884033203,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cbe41cd9-9225-4638-8094-e8bd42715f99": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mariposa_1_Cubo004/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mariposa_1_Cubo004/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "cbe41cd9-9225-4638-8094-e8bd42715f99",
+      "material": null,
+      "name": "Cubo004",
+      "order": 0.027465667428139162,
+      "parentId": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "position": [
+        -0.026962965726852417,
+        13.547021389007568,
+        0.02696406841278076
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ce563dcc-e0ce-42b0-b155-30bcb72f3f64": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/Book_Book2_Closed_3/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/Book_Book2_Closed_3/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "ce563dcc-e0ce-42b0-b155-30bcb72f3f64",
+      "material": null,
+      "name": "Book2_Closed_3",
+      "order": 2.8012847447933984,
+      "parentId": "c73df6a4-a53c-44e5-870f-43a01c74d356",
+      "position": [
+        0,
+        -0.009265914559364319,
+        0.02825663983821869
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ce62aa1e-ef02-48d5-a425-ccfe3fd92dd4": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.16,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/copa_1_Plano009/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/copa_1_Plano009/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "ce62aa1e-ef02-48d5-a425-ccfe3fd92dd4",
+      "material": null,
+      "name": "Plano009",
+      "order": 2.99157737218678,
+      "parentId": "03967f8d-3ebf-4c45-b5fa-56a99a50b94e",
+      "position": [
+        -5.428736686706543,
+        13.349052429199219,
+        0.4624006748199463
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cf492565-f8fa-42d2-9cae-e6eb0cf43f6f": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.24,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mariposa_1_Plano/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mariposa_1_Plano/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "cf492565-f8fa-42d2-9cae-e6eb0cf43f6f",
+      "material": null,
+      "name": "Plano",
+      "order": 3.0274656674281393,
+      "parentId": "b67d0b3e-d413-49a2-a902-f101f61c7975",
+      "position": [
+        0.18266616761684418,
+        13.983283042907715,
+        5.4588631466031075
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "d34b5a0b-dd7d-4b22-a1f7-4446306ccfea": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Cubo/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Cubo/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "d34b5a0b-dd7d-4b22-a1f7-4446306ccfea",
+      "material": null,
+      "name": "Cubo",
+      "order": 0.39001250770736506,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        -0.9809915125370026,
+        9.357239246368408,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "d43ee2d3-d972-48ce-aafc-7b6598e734d5": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/triangulo_2_Cubo001/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/triangulo_2_Cubo001/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "d43ee2d3-d972-48ce-aafc-7b6598e734d5",
+      "material": null,
+      "name": "Cubo001",
+      "order": 1.390012507707365,
+      "parentId": "a5bb0a1a-7f22-4124-a959-6f964d9412c5",
+      "position": [
+        -0.08596718311309814,
+        8.522872686386108,
+        1.1920928955078125e-7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "d707f50d-167b-4ab1-96a6-74dcfd1afcb7": {
+      "components": {
+        "34e7cccf-893f-493b-ad58-6141b8a8d87c": {
+          "id": "34e7cccf-893f-493b-ad58-6141b8a8d87c",
+          "name": "tap-info",
+          "parameters": {
+            "target": "Recurso_4",
+            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
+          }
+        },
+        "3c31a818-095e-48f7-bfdf-8cd0865d7304": {
+          "id": "3c31a818-095e-48f7-bfdf-8cd0865d7304",
+          "name": "tap-info",
+          "parameters": {
+            "alto": 0,
+            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
+          }
+        },
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "af400fb3-8cf5-4f79-bdaa-a9fdbb8f8d49": {
+          "id": "af400fb3-8cf5-4f79-bdaa-a9fdbb8f8d49",
+          "name": "tap-info",
+          "parameters": {
+            "offsetY": 0.15,
+            "text": "Recurso 4"
+          }
+        },
+        "f4d645f4-76aa-425f-92f0-4e8f92bc029a": {
+          "id": "f4d645f4-76aa-425f-92f0-4e8f92bc029a",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":-180},{\"time\":2.5,\"value\":0},{\"time\":5,\"value\":180}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        },
+        "fa50745a-62f8-4392-91a3-92a52328ca13": {
+          "id": "fa50745a-62f8-4392-91a3-92a52328ca13",
+          "name": "tap-info",
+          "parameters": {
+            "target": "Recurso_4",
+            "text": "Descubrirás cómo las formas, los colores y las estructuras de la naturaleza pueden inspirar proyectos creativos. Fortalecerás tus habilidades de dibujo, fotografía y diseño digital."
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/letra_1.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "d707f50d-167b-4ab1-96a6-74dcfd1afcb7",
+      "material": null,
+      "name": "letra_1",
+      "order": 0.4542605403479578,
+      "parentId": "0ed09589-1841-407c-90d2-e3ac7dcda0b1",
+      "position": [
+        0,
+        -0.417,
+        0.686
+      ],
+      "rotation": [
+        -5.247684956523145e-18,
+        -1,
+        3.2132802924698934e-34,
+        6.123233995736766e-17
+      ],
+      "scale": [
+        -0.031,
+        0.035,
+        0.035
+      ]
+    },
+    "e3a7f7bd-a00e-423f-96d9-0a73bd3fdd5e": {
+      "components": {
+        "8dadd9ee-5ca3-4b36-a9cf-8b0783773bb5": {
+          "id": "8dadd9ee-5ca3-4b36-a9cf-8b0783773bb5",
+          "name": "inre-animacion",
+          "parameters": {
+            "autoplay": true,
+            "bucle": true,
+            "duracion": 5,
+            "pistas": "[{\"property\":\"rotation.y\",\"keys\":[{\"time\":0,\"value\":90},{\"time\":2.5,\"value\":270},{\"time\":5,\"value\":450}]}]",
+            "pivoteX": 0,
+            "pivoteY": 0,
+            "pivoteZ": 0,
+            "tramos": "[]",
+            "velocidad": 1
+          }
+        }
+      },
+      "geometry": null,
+      "id": "e3a7f7bd-a00e-423f-96d9-0a73bd3fdd5e",
+      "material": null,
+      "name": "boton_2",
+      "order": 0.013570827392993312,
+      "parentId": "a123968a-29ed-436b-955e-5e75a6a859fc",
+      "position": [
+        0,
+        -0.51,
+        0.619
+      ],
+      "rotation": [
+        0,
+        -0.4155189264070734,
+        0,
+        -0.9095845325188381
+      ],
+      "scale": [
+        0.056,
+        0.056,
+        0.056
+      ]
+    },
+    "e41a47a1-9950-4811-abd7-83106b492069": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/piezas_1_Plano003/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/piezas_1_Plano003/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "e41a47a1-9950-4811-abd7-83106b492069",
+      "material": null,
+      "name": "Plano003",
+      "order": 0.3022629076996799,
+      "parentId": "938b07b7-18e7-479a-9d79-8cba5050691f",
+      "position": [
+        3.230762004852295,
+        0.8147878050804138,
+        -22.936764240264893
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "e6a1106d-a5b3-4cf6-9511-2b725d2d1ba2": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.08,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/copa_1_Plano008/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/copa_1_Plano008/lod0.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "e6a1106d-a5b3-4cf6-9511-2b725d2d1ba2",
+      "material": null,
+      "name": "Plano008",
+      "order": 1.99157737218678,
+      "parentId": "03967f8d-3ebf-4c45-b5fa-56a99a50b94e",
+      "position": [
+        5.545815944671631,
+        13.349052906036377,
+        0.46240055561065674
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fa2c03d0-7a60-4a06-b294-33c3ec321945": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/copa_1_Plano007/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/copa_1_Plano007/lod1.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "fa2c03d0-7a60-4a06-b294-33c3ec321945",
+      "material": null,
+      "name": "Plano007",
+      "order": 0.9915773721867801,
+      "parentId": "03967f8d-3ebf-4c45-b5fa-56a99a50b94e",
+      "position": [
+        0,
+        10.138018608093262,
+        -0.1215505599975586
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fd872535-c424-454e-a64c-5eedb9cb62d6": {
+      "components": {},
+      "geometry": null,
+      "id": "fd872535-c424-454e-a64c-5eedb9cb62d6",
+      "imageTarget": {
+        "name": "Recurso_9"
+      },
+      "material": null,
+      "name": "Marcador · Recurso_9",
+      "order": 9.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ff0dd79c-fcf2-4461-b8c8-77785887a54c": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "ff0dd79c-fcf2-4461-b8c8-77785887a54c",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ffcd88c4-078d-404c-8ca9-9f7776e6c8cf": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.65,
+            "demora": 0.24,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/piezas_1_Plano006/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/piezas_1_Plano006/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "ffcd88c4-078d-404c-8ca9-9f7776e6c8cf",
+      "material": null,
+      "name": "Plano006",
+      "order": 3.3022629076996797,
+      "parentId": "938b07b7-18e7-479a-9d79-8cba5050691f",
+      "position": [
+        19.710877895355225,
+        8.900348663330078,
+        -19.44948148727417
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "e31bc146-cfa6-4571-b8a6-0079ca898a7b": {
+      "activeCamera": "ff0dd79c-fcf2-4461-b8c8-77785887a54c",
+      "id": "e31bc146-cfa6-4571-b8a6-0079ca898a7b",
+      "name": "Espacio principal"
+    }
+  }
+}

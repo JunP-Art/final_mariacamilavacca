@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "modelId": "Book_Book2_Closed_1",
+  "name": "Book2_Closed_1",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -0.08973346650600433,
+      -0.39489856362342834,
+      -0.2792607545852661
+    ],
+    "max": [
+      0.08973346650600433,
+      0.39489856362342834,
+      0.2792607545852661
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 0.4919182245196485
+  },
+  "analysis": {
+    "vertices": 328,
+    "triangles": 170,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 3936,
+    "hasUvs": false,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      0.17946693301200867,
+      0.7897971272468567,
+      0.5585215091705322
+    ],
+    "boundingBox": {
+      "min": [
+        -0.08973346650600433,
+        -0.39489856362342834,
+        -0.2792607545852661
+      ],
+      "max": [
+        0.08973346650600433,
+        0.39489856362342834,
+        0.2792607545852661
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 13848,
+    "estimatedGpuBytes": 9912,
+    "issues": [
+      {
+        "code": "no-uvs",
+        "severity": "info",
+        "message": "El modelo no tiene coordenadas UV."
+      }
+    ],
+    "needsOptimization": false,
+    "recommendedProfile": "none"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 170,
+      "vertices": 328,
+      "bytes": 11116,
+      "geometricError": 0,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 0,
+  "streaming": {
+    "progressive": false,
+    "memoryBudgetMb": 256,
+    "meshCompression": "none",
+    "textureCompression": "none"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}

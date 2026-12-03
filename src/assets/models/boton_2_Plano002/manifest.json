@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "modelId": "boton_2_Plano002",
+  "name": "Plano002",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -0.6034397482872009,
+      -2.0712907314300537,
+      -2.2015771865844727
+    ],
+    "max": [
+      0.6034397482872009,
+      2.0712907314300537,
+      2.2015771865844727
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 3.082422250829722
+  },
+  "analysis": {
+    "vertices": 3830,
+    "triangles": 7640,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 45960,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      1.2068794965744019,
+      4.142581462860107,
+      4.403154373168945
+    ],
+    "boundingBox": {
+      "min": [
+        -0.6034397482872009,
+        -2.0712907314300537,
+        -2.2015771865844727
+      ],
+      "max": [
+        0.6034397482872009,
+        2.0712907314300537,
+        2.2015771865844727
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 260200,
+    "estimatedGpuBytes": 214240,
+    "issues": [],
+    "needsOptimization": false,
+    "recommendedProfile": "none"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 7640,
+      "vertices": 3830,
+      "bytes": 184780,
+      "geometricError": 0,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 0,
+  "streaming": {
+    "progressive": false,
+    "memoryBudgetMb": 256,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}

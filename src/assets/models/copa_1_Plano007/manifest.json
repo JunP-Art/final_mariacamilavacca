@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "modelId": "copa_1_Plano007",
+  "name": "Plano007",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -6.801621913909912,
+      -9.06375789642334,
+      -8.658422470092773
+    ],
+    "max": [
+      6.801621913909912,
+      9.06375789642334,
+      8.658422470092773
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 14.26120778669757
+  },
+  "analysis": {
+    "vertices": 15666,
+    "triangles": 25648,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 187992,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      13.603243827819824,
+      18.12751579284668,
+      17.316844940185547
+    ],
+    "boundingBox": {
+      "min": [
+        -6.801621913909912,
+        -9.06375789642334,
+        -8.658422470092773
+      ],
+      "max": [
+        6.801621913909912,
+        9.06375789642334,
+        8.658422470092773
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 997080,
+    "estimatedGpuBytes": 809088,
+    "issues": [
+      {
+        "code": "degenerate-triangles",
+        "severity": "warn",
+        "message": "Se detectaron ~952 triángulos degenerados o colapsados."
+      },
+      {
+        "code": "out-of-scale",
+        "severity": "warn",
+        "message": "Dimensiones muy grandes (18.1 m). En AR la unidad es el metro."
+      }
+    ],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 20518,
+      "vertices": 12774,
+      "bytes": 553956,
+      "geometricError": 0.00332,
+      "screenSizeThreshold": 0.22
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 4000,
+      "vertices": 3631,
+      "bytes": 136304,
+      "geometricError": 0.06054,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 1,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}

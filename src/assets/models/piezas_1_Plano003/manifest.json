@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "modelId": "piezas_1_Plano003",
+  "name": "Plano003",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -13.126924514770508,
+      -0.8147878050804138,
+      -9.896163940429688
+    ],
+    "max": [
+      13.126924514770508,
+      0.8147878050804138,
+      9.896163940429688
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 16.459468008403295
+  },
+  "analysis": {
+    "vertices": 19706,
+    "triangles": 39404,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 236472,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      26.253849029541016,
+      1.6295756101608276,
+      19.792327880859375
+    ],
+    "boundingBox": {
+      "min": [
+        -13.126924514770508,
+        -0.8147878050804138,
+        -9.896163940429688
+      ],
+      "max": [
+        13.126924514770508,
+        0.8147878050804138,
+        9.896163940429688
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 1339912,
+    "estimatedGpuBytes": 1103440,
+    "issues": [
+      {
+        "code": "out-of-scale",
+        "severity": "warn",
+        "message": "Dimensiones muy grandes (26.3 m). En AR la unidad es el metro."
+      }
+    ],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 31522,
+      "vertices": 15787,
+      "bytes": 758340,
+      "geometricError": 0.00026,
+      "screenSizeThreshold": 0.56
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 15840,
+      "vertices": 7946,
+      "bytes": 381968,
+      "geometricError": 0.00077,
+      "screenSizeThreshold": 0.32
+    },
+    {
+      "level": 2,
+      "path": "lod2.glb",
+      "triangles": 7960,
+      "vertices": 4005,
+      "bytes": 192820,
+      "geometricError": 0.0022,
+      "screenSizeThreshold": 0.16
+    },
+    {
+      "level": 3,
+      "path": "lod3.glb",
+      "triangles": 4000,
+      "vertices": 2023,
+      "bytes": 97732,
+      "geometricError": 0.01005,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 3,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}
